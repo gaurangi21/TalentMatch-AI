@@ -1,0 +1,9 @@
+Kavya Nair
+Summary
+3 years of experience
+Education
+Bachelor's degree
+Skills
+Python, SQL, Machine Learning, NLP, Pandas, Git
+Projects
+Built a Python NLP analysis project using SQL and Pandas.

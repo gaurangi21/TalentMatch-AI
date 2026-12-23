@@ -1,0 +1,9 @@
+Aditya Rao
+Summary
+2 years of experience
+Education
+Bachelor's degree
+Skills
+Python, SQL, Pandas, Git, Tableau
+Projects
+Created a SQL reporting dashboard with Tableau.

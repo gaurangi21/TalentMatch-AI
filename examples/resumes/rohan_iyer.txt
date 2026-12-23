@@ -1,0 +1,9 @@
+Rohan Iyer
+Summary
+6 years of experience
+Education
+Master's degree
+Skills
+Python, SQL, Machine Learning, TensorFlow, Docker, AWS, Git
+Projects
+Deployed a Machine Learning service using Python, Docker and AWS.

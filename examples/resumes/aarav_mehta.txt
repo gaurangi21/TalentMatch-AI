@@ -1,0 +1,9 @@
+Aarav Mehta
+Summary
+5 years of experience
+Education
+Master's degree
+Skills
+Python, SQL, Machine Learning, NLP, PyTorch, Docker, AWS, Git, FastAPI
+Projects
+Built an NLP document classification pipeline with PyTorch and Docker. Deployed Python models on AWS.

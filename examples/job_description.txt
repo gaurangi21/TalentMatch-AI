@@ -1,0 +1,4 @@
+Senior Machine Learning Engineer
+We are looking for an engineer with 4+ years of experience and a Bachelor's degree.
+Required skills: Python, SQL, Machine Learning, NLP, PyTorch, Docker, AWS, Git.
+Experience with end-to-end machine learning projects and model deployment is required.

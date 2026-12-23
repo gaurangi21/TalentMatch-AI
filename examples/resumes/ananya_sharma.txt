@@ -1,0 +1,9 @@
+Ananya Sharma
+Summary
+4 years of experience
+Education
+Bachelor's degree
+Skills
+Python, SQL, Machine Learning, NLP, PyTorch, Docker, Git, Pandas
+Projects
+Developed a Python NLP search application using PyTorch and SQL.
