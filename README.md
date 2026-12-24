@@ -50,7 +50,7 @@ The default matcher uses a built-in skill vocabulary, known aliases, and short c
 
 The optional semantic mode uses Sentence-BERT with the local all-MiniLM-L6-v2 model. For a required skill not found by the explicit matcher, it compares the skill text with resume lines using cosine similarity. Similarity at or above 0.78 is reported as a semantic match for recruiter review, along with the resume line used as evidence.
 
-The semantic threshold is a heuristic. A semantic match can be incorrect, so recruiters should check the evidence before relying on it. The model runs locally after its dependencies and model files have been installed.
+The semantic threshold is a heuristic. A semantic match can be incorrect, so recruiters should check the evidence before relying on it. The model runs locally after its dependencies and model files have been installed. Semantic inference is set to CPU so it works on macOS versions where PyTorch's Metal GPU backend may be incompatible.
 
 ### Explainable score breakdown
 

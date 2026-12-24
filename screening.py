@@ -101,7 +101,10 @@ def semantic_model():
     if not model_name:
         return None
     from sentence_transformers import SentenceTransformer
-    return SentenceTransformer(model_name, local_files_only=True)
+    # On some macOS releases PyTorch's MPS/Metal backend fails during BERT
+    # embedding with an incompatible shader language. The model is small, so
+    # use CPU inference for reliable local semantic matching across Macs.
+    return SentenceTransformer(model_name, local_files_only=True, device="cpu")
 
 def skill_matches(required, resume, skills, catalog):
     matches = []
